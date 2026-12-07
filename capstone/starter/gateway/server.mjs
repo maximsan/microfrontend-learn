@@ -4,7 +4,7 @@
 //   /bff/…                → the BFF: login, me, logout, api/* with CSRF checks (M6)
 //   /events               → one server-sent-event stream of stock levels (M7)
 //   every request         → mint or honour x-trace-id, set x-build-id (M4)
-// Replace the stub below. The reference lives in ../../gateway/server.mjs.
+// Replace the stub below. The reference lives in capstone/gateway/server.mjs.
 import { PORTS } from '../../lib.mjs';
 import { todo } from '../todo.mjs';
 
