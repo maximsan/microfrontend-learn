@@ -43,4 +43,4 @@ VARIANT=starter npm start                                       # your estate on
 
 Work through the milestones in the chapter (M1 → M7); each one turns its group green. `starter/README.md` lists which file serves which milestone. The reference code in this folder is there for when you are stuck.
 
-The acceptance tests only talk HTTP to the gateway, so they also work against an estate you run some other way: `CAPSTONE_URL=http://localhost:5200 npm test`.
+The acceptance tests only talk HTTP to the gateway, so they also work against an estate you run some other way: `CAPSTONE_URL=http://localhost:5200 npm test`. To build somewhere other than `starter/`, set `CAPSTONE_DIR` to that folder: `npm start` and both test suites then use it.
