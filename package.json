@@ -13,7 +13,11 @@
     "test:labs": "node scripts/test-labs.mjs",
     "test:browser": "node scripts/install-labs.mjs && playwright test --project=chrome",
     "test:browser:starter": "node scripts/install-labs.mjs && VARIANT=starter playwright test --project=chrome",
-    "setup:labs": "node scripts/install-labs.mjs"
+    "setup:labs": "node scripts/install-labs.mjs",
+    "practice:init": "node scripts/practice-init.mjs",
+    "practice": "CAPSTONE_DIR=practice/acme-shop node capstone/start.mjs",
+    "test:practice": "CAPSTONE_DIR=practice/acme-shop node --test capstone/test/capstone.test.mjs",
+    "test:practice:browser": "CAPSTONE_DIR=practice/acme-shop playwright test capstone --project=chrome"
   },
   "dependencies": {
     "@mdx-js/mdx": "^3.1.1",

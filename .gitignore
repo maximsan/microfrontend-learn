@@ -9,3 +9,6 @@ playwright-report/
 CLAUDE.local.md
 .claude/settings.local.json
 .claude/worktrees/
+
+# Your own Acme Shop build: its own git repo, never pushed with the book
+practice/acme-shop/
