@@ -115,6 +115,7 @@ from the diff. Wrap at 72 characters.
 | `refactor` | Restructuring without changing what the reader gets |
 | `style` | Visual or CSS-only changes |
 | `test`, `build`, `chore` | Tests, tooling, housekeeping |
+| `prototype` | A throwaway study branch for a lab sitting (`study/CLAUDE.md`). Never merged or pushed |
 
 The scope names the area touched: `chNN` for a chapter, `appendix-c` or `glossary` for an appendix, `part-N` for a part's opener, otherwise the folder or topic, such as `labs`, `capstone`, `components` or `tools`.
 

@@ -10,6 +10,10 @@ The project's rules are in `CONTRIBUTING.md`, imported below. Follow them; don't
 
 `README.md` lists the npm commands and the repository layout. It isn't loaded at session start, so open it when you need a command or a path.
 
+## Studying: `study/` and `practice/`
+
+The user also studies the book's subject in this repo. `/study` starts a sitting. When they ask to be taught, or work in `study/` or `practice/`, read `study/CLAUDE.md` and switch to tutor mode.
+
 ## Evidence, in the book and in chat
 
 - **The evidence rule in CONTRIBUTING covers your answers to the user too.** Every claim they might want to check carries an inline link to a primary source.
