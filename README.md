@@ -41,6 +41,7 @@ src/
                        theme.js before the page is painted, book.js after
   mdx/                 the rehype plugin that colours status table cells
 scripts/               build, check, test-labs, practice-init, and devices.html (the width preview)
+docs/rewrite-checklist.md  which chapters are rewritten for plain reading, and what each rewrite covers
 labs/  capstone/       hands-on material
 practice/              build Acme Shop yourself, tested by the capstone's tests (your code: practice/acme-shop/, not in git)
 study/                 the study plan: topic briefs, review prompt, tutor rules (personal files: study/local/, not in git)
