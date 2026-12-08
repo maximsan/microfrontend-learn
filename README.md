@@ -40,9 +40,12 @@ src/
   client/              the only JavaScript the reader runs (no React in the browser):
                        theme.js before the page is painted, book.js after
   mdx/                 the rehype plugin that colours status table cells
-scripts/               build, check, test-labs, and devices.html (the width preview)
+scripts/               build, check, test-labs, practice-init, and devices.html (the width preview)
 docs/rewrite-checklist.md  which chapters are rewritten for plain reading, and what each rewrite covers
 labs/  capstone/       hands-on material
+practice/              build Acme Shop yourself, tested by the capstone's tests (your code: practice/acme-shop/, not in git)
+study/                 the study plan: topic briefs, review prompt, tutor rules (personal files: study/local/, not in git)
+docs/GLOSSARY.md       the words used in study/ and practice/
 ```
 
 ## Commands
@@ -58,6 +61,10 @@ labs/  capstone/       hands-on material
 | `npm run test:labs` | Every lab's and the capstone's Node tests, against the references |
 | `npm run test:browser` | Every lab's and the capstone's Playwright tests in Chrome, against the references |
 | `npm run test:browser:starter` | The same tests against the starters: the exercises should all fail |
+| `npm run practice:init` | Copies the capstone's starter to `practice/acme-shop/`, as its own git repo |
+| `npm run practice` | Starts that build on http://localhost:5200 |
+| `npm run test:practice` | The capstone's HTTP acceptance tests against that build |
+| `npm run test:practice:browser` | The capstone's browser tests against that build |
 
 ## Contributing
 

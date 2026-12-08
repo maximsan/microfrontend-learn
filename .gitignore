@@ -9,3 +9,9 @@ playwright-report/
 CLAUDE.local.md
 .claude/settings.local.json
 .claude/worktrees/
+
+# Personal study files: mission, notes and progress. Never committed
+study/local/
+
+# Your own Acme Shop build: its own git repo, never pushed with the book
+practice/acme-shop/
